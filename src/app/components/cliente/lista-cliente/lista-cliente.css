@@ -1,0 +1,37 @@
+.container {
+  width: 95%;
+  margin: auto;
+}
+
+table {
+  width: 95%;
+  margin-top: 1rem;
+}
+
+mat-form-field {
+  width: 100%;
+  margin-top: 1rem;
+}
+
+button {
+  width: 100%;
+  margin-top: 1rem;
+}
+
+h1 {
+  width: 100%;
+  text-align: center;
+  margin-bottom: 2rem;
+  color: gray;
+}
+
+
+.icones-acoes a {
+  color: gray;
+  text-decoration: none;
+}
+
+.icones-acoes a:hover {
+  color: #1976d2;
+  cursor: pointer;
+}
